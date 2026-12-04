@@ -380,5 +380,34 @@
 },"LocaleControls": {
   "changeLanguage": "Switch language",
   "changeTheme": "Change color theme"
+},
+"DashboardShell": {
+  "workspace": "Workspace",
+  "locale": "Locale",
+  "today": "Today",
+  "sell": "Sell",
+  "stock": "Stock",
+  "shop": "Shop",
+  "workspace": "Workspace",
+  "catalog": "Catalog",
+  "sales": "Sales",
+  "business": "Business",
+  "review": "Review",
+  "trust": "Trust",
+  "platform": "Platform",
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "orders": "Orders",
+  "inventory": "Inventory",
+  "rfqs": "RFQs",
+  "suppliers": "Suppliers",
+  "reports": "Reports",
+  "settings": "Settings",
+  "imports": "Imports",
+  "promotions": "Promotions",
+  "verification": "Verification",
+  "sellerRisk": "Seller Risk",
+  "referenceData": "Reference Data",
+  "staff": "Staff"
 }
 }

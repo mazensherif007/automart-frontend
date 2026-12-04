@@ -380,5 +380,33 @@
 },"LocaleControls": {
   "changeLanguage": "تغيير اللغة",
   "changeTheme": "تغيير مظهر الموقع"
+},
+"DashboardShell": {
+  "workspace": "مساحة العمل",
+  "locale": "اللغة",
+  "today": "اليوم",
+  "sell": "البيع",
+  "stock": "المخزون",
+  "shop": "المتجر",
+  "catalog": "الكتالوج",
+  "sales": "المبيعات",
+  "business": "الأعمال",
+  "review": "المراجعة",
+  "trust": "الثقة",
+  "platform": "المنصة",
+  "dashboard": "لوحة التحكم",
+  "products": "المنتجات",
+  "orders": "الطلبات",
+  "inventory": "المخزون",
+  "rfqs": "طلبات الأسعار",
+  "suppliers": "الموردون",
+  "reports": "التقارير",
+  "settings": "الإعدادات",
+  "imports": "الاستيراد",
+  "promotions": "العروض",
+  "verification": "التحقق",
+  "sellerRisk": "مخاطر البائع",
+  "referenceData": "البيانات المرجعية",
+  "staff": "فريق المنصة"
 }
 }
